@@ -29,6 +29,16 @@ if status is-interactive
     end
 end
 
+function pbcopy
+    if command -q pbcopy
+        command pbcopy
+    else
+        set -l data (cat)
+        set -l encoded (printf '%s' "$data" | base64 -w 0)
+        printf '\e]52;c;%s\a' "$encoded"
+    end
+end
+
 set -gx EDITOR nvim
 set -gx VISUAL nvim
 set -gx PATH $HOME/.bun/bin $HOME/.local/bin $PATH
