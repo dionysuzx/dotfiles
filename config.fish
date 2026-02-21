@@ -33,7 +33,7 @@ function pbcopy
     if command -q pbcopy
         command pbcopy
     else
-        set -l data (cat)
+        read -z -l data
         set -l encoded (printf '%s' "$data" | base64 -w 0)
         printf '\e]52;c;%s\a' "$encoded"
     end
