@@ -9,18 +9,18 @@ Hello there! I believe that small choices in daily tools compound into big gains
 - **jetbrains mono** - font
 
 ### Package Managers & Utils
-- **nix** - primary package manager
-- **homebrew** - secondary package manager on macOS
+- ~~**nix** - primary package manager~~
+- **homebrew** - ~~secondary~~ primary package manager on macOS (reasoning: determinate nix went paid/weird, unsure how to do a clean setup)
 
 ### Keyboard
 - **apple magic keyboard** - keyboard
 - **karabiner elements** - keyboard configurator
+- **Rectangle app**
 
 ### Other must haves
-- **amphetamine** - keeps computer awake (see [here](https://github.com/x74353/Amphetamine-Power-Protect/issues/6#issuecomment-3747401635) for standard/admin setup)
+- **amphetamine** - keeps computer awake
 - **vimium** - move around the browser
 - **tailscale** - easy wireguard vpn
-- **stats** - monitor system
 - **lima vm** - vm isolation
 
 ### GNU/Linux things
